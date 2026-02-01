@@ -10,3 +10,4 @@ touch research/trials.ipynb
 touch requirements.txt
 
 echo "done"
+-e .
